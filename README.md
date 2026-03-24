@@ -12,6 +12,9 @@ python ingest.py dataset.csv
 ## Docker Hub
 https://hub.docker.com/r/yourusername/customer-analytics
 
+## GitHub Repo
+https://github.com/yourusername/customer-analytics
+
 ## Flow
 ingest → preprocess → analytics → visualize → cluster
 

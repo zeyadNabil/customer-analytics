@@ -1,0 +1,5 @@
+cluster
+0    310977
+1    225631
+2        33
+Name: count, dtype: int64
